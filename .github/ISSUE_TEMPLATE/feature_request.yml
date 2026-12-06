@@ -1,0 +1,21 @@
+name: Feature request
+description: Propose a change to the interface, configuration or documentation.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What problem are you trying to solve?
+      description: Explain the use case without including private information.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour and alternatives
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Accessibility, privacy and provider implications
