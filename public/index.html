@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="application-name" content="PanEuropa Youth Diplomatic AI (PEYDAI)">
+  <meta name="description" content="PanEuropa Youth Diplomatic AI (PEYDAI) is a technology initiative of PEYDN (Youth Paneuropa), the youth wing of PanEuropa Bulgaria.">
+  <meta property="og:title" content="PanEuropa Youth Diplomatic AI (PEYDAI)">
+  <meta property="og:description" content="Artificial Intelligence for the Next Generation of European Leaders.">
+  <meta name="referrer" content="no-referrer">
+  <title>PanEuropa Youth Diplomatic AI (PEYDAI)</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./src/app.mjs"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" id="brand-home" href="./">
+        <img id="brand-mark" src="./assets/mark.svg" width="38" height="38" alt="">
+        <span id="brand-name">PanEuropa Youth Diplomatic AI (PEYDAI)</span>
+      </a>
+      <div class="controls">
+        <button id="theme" class="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>◐</button>
+        <label id="language-control" class="language" hidden>
+          <span id="language-label" class="sr-only">Language</span>
+          <select id="language" aria-labelledby="language-label"></select>
+        </label>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <a id="organization" hidden></a>
+      <h1 id="page-title">PanEuropa Youth Diplomatic AI (PEYDAI)</h1>
+      <p id="tagline">Artificial Intelligence for the Next Generation of European Leaders.</p>
+      <p id="description"></p>
+      <p id="status" role="status" tabindex="-1">Loading PanEuropa Youth Diplomatic AI (PEYDAI)…</p>
+      <noscript><p>Enable JavaScript to use PanEuropa Youth Diplomatic AI (PEYDAI).</p></noscript>
+    </div>
+  </main>
+  <button id="launcher" class="launcher" type="button" aria-haspopup="dialog" aria-controls="assistant" hidden>
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H9l-5 4v-4a3 3 0 0 1-2-3V6a3 3 0 0 1 3-3Z"/></svg>
+    <span id="launcher-label">Open assistant</span>
+  </button>
+  <dialog id="assistant" aria-labelledby="panel-title">
+    <div class="panel-top">
+      <h2 id="panel-title">PanEuropa Youth Diplomatic AI (PEYDAI)</h2>
+      <form method="dialog"><button id="close" class="icon" type="submit" aria-label="Close">×</button></form>
+    </div>
+    <p id="panel-description"></p>
+    <div id="examples" hidden>
+      <div id="topics" class="topics"></div>
+      <label id="prompt-box" hidden>
+        <span id="prompt-label">Example prompt</span>
+        <textarea id="prompt" readonly rows="5"></textarea>
+      </label>
+    </div>
+    <button id="connect" class="primary" type="button" hidden>Load chat</button>
+    <a id="external-link" class="primary" target="_blank" rel="noopener noreferrer" hidden>Open provider</a>
+    <p id="panel-status" role="status"></p>
+  </dialog>
+</body>
+</html>

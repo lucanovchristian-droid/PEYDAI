@@ -1,0 +1,15 @@
+{
+  "name": "peydai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PanEuropa Youth Diplomatic AI (PEYDAI) — multilingual assistant interface for youth and civic organisations",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test",
+    "check": "npm test && npm run audit:release",
+    "audit:release": "node scripts/audit-release.mjs"
+  }
+}

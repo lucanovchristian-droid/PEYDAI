@@ -1,0 +1,18 @@
+{
+  "brand": {
+    "name": "PanEuropa Youth Diplomatic AI (PEYDAI)",
+    "tagline": "Artificial Intelligence for the Next Generation of European Leaders.",
+    "organization": "PEYDN (Youth Paneuropa), the youth wing of PanEuropa Bulgaria",
+    "organizationUrl": "https://peydn.org/",
+    "logo": "./assets/mark.svg",
+    "primary": "#003399",
+    "accent": "#ffd05a"
+  },
+  "defaultLocale": "bg",
+  "locales": {
+    "bg": { "label": "BG" },
+    "en": { "label": "EN" },
+    "fr": { "label": "FR" }
+  },
+  "assistant": { "type": "preview" }
+}
