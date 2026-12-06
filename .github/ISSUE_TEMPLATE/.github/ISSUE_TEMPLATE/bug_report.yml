@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible problem with the public PEYDAI interface.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "For vulnerabilities, follow SECURITY.md. Use synthetic data and omit tokens, personal information and private logs."
+  - type: input
+    id: environment
+    attributes:
+      label: Commit, browser and provider mode
+      placeholder: "e.g. main, Firefox, preview"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and observed behaviour
+    validations:
+      required: true
